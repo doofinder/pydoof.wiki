@@ -1,6 +1,3 @@
-Pydoof (Python)
-=============================
-
 PyDoof is a Python client for Doofinder APIs (management and search). It provides easy access to Doofinder endpoint, including parameters-parsing and requests authentication.
 
 Packaging Python Projects
