@@ -1,1 +1,1 @@
-Welcome to the pydoof wiki!
+[Pydoof](https://github.com/doofinder/pydoof/wiki/Pydoof-(Python))
